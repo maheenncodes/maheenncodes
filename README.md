@@ -3,6 +3,15 @@
 👋 Hi, I’m Maheen — I love solving problems and taking on a good challenge.<br>Always learning better ways to write clean, scalable, and maintainable code.
 
 
+# 🚀 Featured Project:
+### [Tuck](https://github.com/maheenncodes/tuck)
+A free, open source snippet manager for Mac. Save the commands, links and text you paste every day, then paste them into any app with ⌘⇧V.
+No accounts, no tracking, and it only keeps what you choose to save.
+
+[Website](https://maheenncodes.github.io/tuck/) · [Download for Mac](https://github.com/maheenncodes/tuck/releases/latest) · [Code](https://github.com/maheenncodes/tuck)
+
+<a href="https://maheenncodes.github.io/tuck/"><img src="https://maheenncodes.github.io/tuck/demo.gif" width="600" alt="Demo: Tuck saves a command from a messy note and pastes it into Terminal"></a>
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maheen0104) 
 
